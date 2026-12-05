@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный OSINT-проект | Портфолио практических работ</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+        h1, h2 { color: #0b3d91; }
+        .card { border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 15px; background: #f9f9fb; }
+        .tag { display: inline-block; background: #e3ecf8; color: #0b3d91; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Учебная инфраструктура OSINT-лаборатории</h1>
+    <p>Тестовый учебный ресурс, созданный для отработки методов пассивной технической разведки инфраструктуры (Практическое занятие №7) и систематизации результатов практических занятий №1–6.</p>
+
+    <h2>Сводка выполненных модулей (Кейс: Университет Гонконга — HKU)</h2>
+
+    <div class="card">
+        <span class="tag">ПЗ 1–2</span> <strong>Ручной поиск и HTML-скрапинг</strong>
+        <p>Формирование карты открытых источников HKU. Разработка парсера на Python (<code>requests</code> + <code>BeautifulSoup</code>) для раздела новостей HKU Mainland Affairs (собрано 25 записей с соблюдением <code>robots.txt</code> и задержек).</p>
+    </div>
+
+    <div class="card">
+        <span class="tag">ПЗ 3</span> <strong>Сбор данных через REST API</strong>
+        <p>Работа с открытым научным индексом OpenAlex API: курсорная пагинация, обработка ошибок, нормализация JSON в табличный формат (50 публикаций HKU).</p>
+    </div>
+
+    <div class="card">
+        <span class="tag">ПЗ 4</span> <strong>Динамический контент и Headless-браузеры</strong>
+        <p>Сбор динамически подгружаемых данных на платформе Wix с использованием <code>Playwright</code> и явных ожиданий (55 записей за 25,86 с).</p>
+    </div>
+
+    <div class="card">
+        <span class="tag">ПЗ 5</span> <strong>Анализ графов взаимодействий</strong>
+        <p>Построение направленного графа взаимодействий (<code>NetworkX</code>) в открытых репозиториях HKU-MARS, расчёт метрик центральности, выделение 5 сообществ методом Лувена (модулярность 0,6007) и полная анонимизация акторов.</p>
+    </div>
+
+    <hr>
+    <p><small>Ресурс используется исключительно в образовательных целях в рамках курса «Сбор первичных данных цифрового следа».</small></p>
+</body>
+</html>
